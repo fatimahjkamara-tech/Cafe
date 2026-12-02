@@ -1,2 +1,3 @@
 class Cafe:
-  __init__(
+  def __init__(self, inventory, menu, ledger, upgrades, day=1)
+  
