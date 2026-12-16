@@ -1,0 +1,5 @@
+[
+  {"name": "Jordan", "likes": ["sweet", "milk"], "dislikes": ["strong"], "patience": 4},
+  {"name": "Priya", "likes": ["strong", "hot"], "dislikes": ["sweet"], "patience": 2},
+  {"name": "Sam", "likes": ["cold"], "dislikes": [], "patience": 5}
+]
