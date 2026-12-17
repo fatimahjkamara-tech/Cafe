@@ -5,3 +5,4 @@ B15-2,Olaoluwa Falaye,customer.py,Customer.choose_order,1,1,no,6b4715d263e5f09a5
 B15-2,Olaoluwa Falaye,customer.py,load_customers,2,4;12,no,6b4715d263e5f09a53c91f98c23db63c6c7adac3,individual,
 B15-1,Fernando Barrios,customer.py,Customer.calculate_satisfaction,1,2,no,63baf0a04da1b720933fe28fcb9c7c493df945f8,individual,
 B15-1,Fernando Barrios,finance.py,Finance.calculate_daily_profit,2,8,no,79247187fd9bb23d0f8d90e636cbec54b5d3eb52,individual,
+b15-3, Fatimah Kamara,cafe.py,Inventory.use_ingredients, 3, 10, yes,  
