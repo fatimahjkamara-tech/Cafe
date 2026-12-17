@@ -11,7 +11,7 @@ Group members: Fatimah Kamara, Miguel Lopez, Fernando Barrios, Olaoluwa Falaye
 | main.py | Partial, non-interactive demo: customers choose orders and the day's profit is printed. |
 | demo.py | Playable version of the game. The player types the ingredients for each order. |
 | menu.py | Defines Drink and Menu. A Drink stores its name, price, recipe and tags and checks whether the player made it correctly. A Menu holds every drink, lists the ones the cafe can currently offer, and recommends substitutes when an order cannot be made. |
-| inventory.py | [TODO: describe] |
+| inventory.py | Keeps tracks of the current stock, catalog, & unlocked ingredients and their prices. |
 | customer.py | Defines Customer (likes, dislikes, patience) and load_customers. Customers choose an order and receive a satisfaction score. |
 | finance.py | Defines Finance, which records transactions and calculates daily profit. |
 | cafe.py | Defines Cafe, which holds the inventory, menu, ledger, upgrades and current day. |
