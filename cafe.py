@@ -52,7 +52,7 @@ class Cafe:
       if item_name not in self.upgrades:
          raise KeyError(f"{item_name} not in upgrades")
       if item_name in self.furniture:
-         raise ValueError(f"item_name} has already been purchased")
+         raise ValueError(f"{item_name} has already been purchased")
 
 
       cost = self.upgrades[item_name].get("cost", 0)
