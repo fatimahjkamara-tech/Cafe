@@ -1,9 +1,4 @@
 """Cafe module for Cozy Sip Cafe.
-
-Cafe ties everything else together: inventory, menu, finances (ledger),
-equipment/furniture, and upgrades. Only __init__ is implemented so far --
-see PROGRESS.md for what's left (serve_order, comfort_score,
-upgrade_equipment, buy_furniture, is_complete).
 """
 
 
